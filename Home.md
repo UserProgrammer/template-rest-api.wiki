@@ -3,4 +3,4 @@ Welcome to the template-rest-api wiki!
 TODO:
 <br>
 * Update the logging configuration file so that it supports two loggers: one at the Spring level, and another at the application level.
-* Update pom file to resolve the following warning produced by JUnit: WARNING: TestEngine with ID 'junit-vintage' failed to discover tests
+* Update pom file to resolve the following warning produced by JUnit: `WARNING: TestEngine with ID 'junit-vintage' failed to discover tests`
